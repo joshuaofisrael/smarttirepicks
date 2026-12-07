@@ -2,6 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied', region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'], wait_for_update:500});
+    gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'granted'});
+    (function () {
+      var c = null;
+      try { c = localStorage.getItem('stp_analytics_consent'); } catch (e) {}
+      if (c === 'no') gtag('consent', 'update', {analytics_storage:'denied'});
+      else if (c === 'yes') gtag('consent', 'update', {analytics_storage:'granted'});
+    })();
+    gtag('js', new Date());
+    gtag('config', 'G-EKQFLYCHHG', {anonymize_ip:true, allow_google_signals:false, allow_ad_personalization_signals:false});
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EKQFLYCHHG"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How to Store Tires: Winter and Summer Tire Storage</title>
   <meta name="description" content="How to store tires off season: stack or stand them, on or off rims, cool, dark and away from ozone. A simple USTMA cited tire storage checklist.">
