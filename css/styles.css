@@ -246,6 +246,15 @@ main { min-height: 55vh; }
   vertical-align: top;
 }
 .content-block th { background: #f0f3f8; }
+@media (max-width: 820px) {
+  main table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
 .cta-box {
   margin-top: 1.75rem;
   padding: 1.1rem 1.2rem;
