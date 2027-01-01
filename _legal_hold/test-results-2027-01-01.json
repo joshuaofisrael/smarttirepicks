@@ -1,0 +1,400 @@
+{
+  "note": "Real geo-IP cannot be simulated; EEA-like run uses de-DE / Europe/Berlin locale and timezone only.",
+  "consent": [
+    {
+      "tag": "local-US",
+      "base": "http://127.0.0.1:8765",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "withGpc": false,
+      "steps": [
+        {
+          "label": "first-load",
+          "path": "/",
+          "trackingRequests": [],
+          "cookieNames": [],
+          "localStorage": {},
+          "bannerPresent": true,
+          "acceptRejectEqual": true,
+          "cookieSettingsLink": true
+        },
+        {
+          "label": "after-reject",
+          "trackingRequests": [],
+          "localStorage": "no",
+          "bannerGone": true
+        },
+        {
+          "label": "accept-then-withdraw-reject",
+          "trackingAfterAccept": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorageAfterWithdraw": "no"
+        },
+        {
+          "label": "after-accept",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorage": "yes"
+        }
+      ]
+    },
+    {
+      "tag": "local-EEA-like",
+      "base": "http://127.0.0.1:8765",
+      "locale": "de-DE",
+      "timezoneId": "Europe/Berlin",
+      "withGpc": false,
+      "steps": [
+        {
+          "label": "first-load",
+          "path": "/",
+          "trackingRequests": [],
+          "cookieNames": [],
+          "localStorage": {},
+          "bannerPresent": true,
+          "acceptRejectEqual": true,
+          "cookieSettingsLink": true
+        },
+        {
+          "label": "after-reject",
+          "trackingRequests": [],
+          "localStorage": "no",
+          "bannerGone": true
+        },
+        {
+          "label": "accept-then-withdraw-reject",
+          "trackingAfterAccept": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorageAfterWithdraw": "no"
+        },
+        {
+          "label": "after-accept",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorage": "yes"
+        }
+      ]
+    },
+    {
+      "tag": "local-US-GPC",
+      "base": "http://127.0.0.1:8765",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "withGpc": true,
+      "steps": [
+        {
+          "label": "first-load",
+          "path": "/",
+          "trackingRequests": [],
+          "cookieNames": [],
+          "localStorage": {
+            "stp_analytics_consent": "no"
+          },
+          "bannerPresent": false,
+          "acceptRejectEqual": false,
+          "cookieSettingsLink": true
+        },
+        {
+          "label": "after-reject",
+          "trackingRequests": [],
+          "localStorage": "no",
+          "bannerGone": true
+        },
+        {
+          "label": "accept-then-withdraw-reject",
+          "trackingAfterAccept": [],
+          "localStorageAfterWithdraw": "no"
+        },
+        {
+          "label": "after-accept",
+          "trackingRequests": [],
+          "localStorage": "no"
+        }
+      ]
+    },
+    {
+      "tag": "live-US",
+      "base": "https://smarttirepicks.com",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "withGpc": false,
+      "steps": [
+        {
+          "label": "first-load",
+          "path": "/",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://pagead2.googlesyndication.com/pagead/gen_204",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "cookieNames": [
+            "_ga_EKQFLYCHHG",
+            "_ga",
+            "test_cookie"
+          ],
+          "localStorage": {},
+          "bannerPresent": false,
+          "acceptRejectEqual": false,
+          "cookieSettingsLink": true
+        },
+        {
+          "label": "after-reject",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://www.google-analytics.com/g/collect",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://pagead2.googlesyndication.com/pagead/gen_204",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorage": null,
+          "bannerGone": true
+        },
+        {
+          "label": "accept-then-withdraw-reject",
+          "trackingAfterAccept": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://pagead2.googlesyndication.com/pagead/gen_204",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorageAfterWithdraw": null
+        },
+        {
+          "label": "after-accept",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://pagead2.googlesyndication.com/pagead/gen_204",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorage": null
+        }
+      ]
+    },
+    {
+      "tag": "live-EEA-like",
+      "base": "https://smarttirepicks.com",
+      "locale": "de-DE",
+      "timezoneId": "Europe/Berlin",
+      "withGpc": false,
+      "steps": [
+        {
+          "label": "first-load",
+          "path": "/",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://pagead2.googlesyndication.com/pagead/gen_204",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "cookieNames": [
+            "_ga_EKQFLYCHHG",
+            "_ga",
+            "test_cookie"
+          ],
+          "localStorage": {},
+          "bannerPresent": false,
+          "acceptRejectEqual": false,
+          "cookieSettingsLink": true
+        },
+        {
+          "label": "after-reject",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://pagead2.googlesyndication.com/pagead/gen_204",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorage": null,
+          "bannerGone": true
+        },
+        {
+          "label": "accept-then-withdraw-reject",
+          "trackingAfterAccept": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://pagead2.googlesyndication.com/pagead/gen_204",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorageAfterWithdraw": null
+        },
+        {
+          "label": "after-accept",
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://static.cloudflareinsights.com/beacon.min.js",
+            "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+            "https://www.google-analytics.com/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+            "https://pagead2.googlesyndication.com/pagead/gen_204",
+            "https://googleads.g.doubleclick.net/pagead/ads",
+            "https://cloudflareinsights.com/cdn-cgi/rum",
+            "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "localStorage": null
+        }
+      ]
+    }
+  ],
+  "axe": {
+    "local": [
+      {
+        "path": "/",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 3
+          }
+        ]
+      },
+      {
+        "path": "/guides/tire-plug-vs-patch/",
+        "violations": []
+      },
+      {
+        "path": "/fitment/choose-tire-size/",
+        "violations": []
+      }
+    ],
+    "live": [
+      {
+        "path": "/",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 4
+          }
+        ]
+      },
+      {
+        "path": "/guides/tire-plug-vs-patch/",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "path": "/fitment/choose-tire-size/",
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 1
+          }
+        ]
+      }
+    ]
+  },
+  "links": {
+    "local": [],
+    "liveChanged": []
+  }
+}
