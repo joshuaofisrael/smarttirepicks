@@ -1,0 +1,43 @@
+{
+  "first": {
+    "withGpc": false,
+    "tracking": [],
+    "banner": 1,
+    "accept": 1,
+    "reject": 1,
+    "cookieSettings": 1,
+    "ls": null
+  },
+  "gpcFirst": {
+    "withGpc": true,
+    "tracking": [],
+    "banner": 0,
+    "accept": 0,
+    "reject": 0,
+    "cookieSettings": 1,
+    "ls": "no"
+  },
+  "reject": {
+    "action": "reject",
+    "before": [],
+    "after": [],
+    "ls": "no"
+  },
+  "accept": {
+    "action": "accept",
+    "before": [],
+    "after": [
+      "https://www.googletagmanager.com/gtag/js",
+      "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+      "https://static.cloudflareinsights.com/beacon.min.js",
+      "https://cloudflareinsights.com/cdn-cgi/rum",
+      "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js",
+      "https://www.google-analytics.com/g/collect",
+      "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html",
+      "https://googleads.g.doubleclick.net/pagead/ads",
+      "https://pagead2.googlesyndication.com/bg/8BTquBDRbQVIaI-okwd2l9iVEg_-u0V4SJO66At1H6A.js",
+      "https://pagead2.googlesyndication.com/pagead/sodar"
+    ],
+    "ls": "yes"
+  }
+}
